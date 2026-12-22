@@ -598,8 +598,8 @@ CCTV17,http://45.192.97.170:8880/play/265882.m3u8
 电视指南,http://45.192.97.170:8880/play/5985.m3u8
 电视指南,http://45.192.97.170:8880/play/5986.m3u8
 电视指南,http://121.10.7.16:4000/udp/239.253.43.10:5146
-电视指南,http://61.145.188.90:50055/udp/239.253.43.10:5146
-电视指南,http://124.165.232.26:8085/rtp/226.0.2.218:9656
+电视指南,http://61.145.188.90:60033/udp/239.253.43.10:5146
+电视指南,http://124.165.232.26:8084/rtp/226.0.2.218:9656
 电视指南,http://124.165.232.26:8083/rtp/226.0.2.218:9656
 电视指南,http://60.30.67.45:8834/rtp/225.1.2.167:5002
 电视指南,http://60.30.67.44:8834/rtp/225.1.2.167:5002
@@ -1847,7 +1847,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 汕头经济,http://113.95.135.148:8188/rtp/239.253.43.46:5146
 汕头经济,http://2.0754.eu.org/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&down=1
 汕头经济,http://121.10.7.16:4000/udp/239.253.43.46:5146
-汕头经济,http://61.145.188.90:50055/udp/239.253.43.46:5146
+汕头经济,http://61.145.188.90:60033/udp/239.253.43.46:5146
 汕头经济,http://129.211.14.102:25000/gdst.php?id=st2&token=www.9kds.com
 汕头经济,js://sttv.js?id=st2
 汕头综合,http://45.192.97.170:8880/play/339658.m3u8
@@ -1891,14 +1891,14 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 深圳少儿,https://stream1.freetv.fun/shen-zhen-shao-er-2.ctv
 深圳少儿,http://183.11.239.36:808/hls/157/index.m3u8
 深圳电视剧频道,http://121.10.7.16:4000/udp/239.77.1.177:5146
-深圳电视剧频道,http://61.145.188.90:50055/udp/239.77.1.177:5146
+深圳电视剧频道,http://61.145.188.90:60033/udp/239.77.1.177:5146
 深圳移动电视,http://39.108.121.82:7004/proxy/sztv-7869.m3u8
 深圳移动电视,http://nn.7x9d.cn/深圳最新.php?id=szyd
 深圳移动电视,http://125.89.163.44:8888/udp/239.77.1.175:5146
 深圳移动电视,http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdszyd
 深圳移动电视,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2250&tk=a0c4f6cfaba3
 深圳财经生活,http://121.10.7.16:4000/udp/239.77.1.242:5146
-深圳财经生活,http://61.145.188.90:50055/udp/239.77.1.242:5146
+深圳财经生活,http://61.145.188.90:60033/udp/239.77.1.242:5146
 深圳财经生活,http://nn.7x9d.cn/深圳最新.php?id=szcjsh
 深圳财经生活,https://stream1.freetv.fun/shen-zhen-cai-jing-sheng-huo-4.ctv
 深圳财经生活,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=8853&tk=a0c4f6cfaba3
@@ -1922,7 +1922,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 深圳都市频道,http://14.145.143.166:14022/rtp/239.77.1.176:5146
 深圳都市频道,http://113.95.135.148:8188/rtp/239.77.1.176:5146
 深圳都市频道,http://121.10.7.16:4000/udp/239.77.1.176:5146
-深圳都市频道,http://61.145.188.90:50055/udp/239.77.1.176:5146
+深圳都市频道,http://61.145.188.90:60033/udp/239.77.1.176:5146
 潮州民生,http://113.83.242.69:6677/rtp/239.253.43.75:5146
 潮州民生,http://183.7.19.121:4022/rtp/239.253.43.75:5146
 潮州民生,http://183.30.201.84:10002/rtp/239.253.43.75:5146
@@ -1949,7 +1949,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 
 
 凤凰频道,#genre#
-凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/
+凤凰中文,https://cdn3.indevs.in/stream/live/fhzw/#http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰中文,http://173.208.234.146/live/fhzw.m3u8
 凤凰中文,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=2
 凤凰中文,http://103.38.82.178:5006/fengshows-chinese.flv?live=1
@@ -1969,11 +1969,10 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2
 凤凰中文,https://iptv.raind.fun/fengshows-chinese.flv?live=1
 凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
-凤凰资讯,https://cdn3.indevs.in/stream/live/fhzx/
+凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰资讯,http://173.208.234.146/live/fhzx.m3u8
 凤凰资讯,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=2&s=2
 凤凰资讯,http://103.38.82.178:5006/fengshows-info.flv?live=1
-凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰资讯,http://45.192.97.170:8880/play/37304.m3u8
 凤凰资讯,http://45.192.97.170:8880/play/339435.m3u8
 凤凰资讯,http://45.192.97.170:8880/play/4826.m3u8
@@ -1989,6 +1988,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
 凤凰资讯,http://giwon.ddns.net:5555/udp/239.94.2.50:5140
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+凤凰资讯,http://173.208.234.146/live/fhzx.m3u8?zbj
 凤凰香港,http://173.208.234.146/live/fhhk.m3u8
 凤凰香港,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=129&s=11
 凤凰香港,http://103.38.82.178:5006/fengshows-hongkong.flv?live=1
@@ -2004,11 +2004,11 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 凤凰香港,http://k.061899.xyz/k.php?id=fhhk
 凤凰香港,js://fh.js?id=fhhk
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
-凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
 凤凰香港,http://173.208.234.146/live/fhxg.m3u8
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,http://r.jdshipin.com/NfC0f
 凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
+凤凰香港,https://cdn6.163189.xyz/163189/fhhk
 香港卫视,http://webcast.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 香港卫视,https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.ctv
 香港卫视,https://stream1.freetv.fun/c751876ae5ceaa0d82b5cf2badc152342aa92a4b45bf504d12ee45966b2fc644.ctv
@@ -2039,4 +2039,4 @@ TVB翡翠台,https://cc.123.rr.kg/163189/fct
 
 
 更新时间,#genre#
-20261221 20:42,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
+20261222 09:14,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
