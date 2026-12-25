@@ -10,7 +10,7 @@ CCTV1,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226737/1.m3u8
 CCTV1,http://go.bkpcp.top/mg/cctv1
 CCTV1,http://120.198.84.146:9901/tsfile/live/1023_1.m3u8
 CCTV1,http://123.115.207.84:5001/608807420
-CCTV1,http://139.196.27.61:8090/relay/ysp-cctv1.m3u8
+CCTV1,http://39.108.121.82:7004/relay/ysp-cctv1.m3u8
 CCTV1,http://45.192.97.170:8880/play/350207.m3u8
 CCTV1,http://45.192.97.170:8880/play/370553.m3u8
 CCTV1,http://45.192.97.170:8880/play/370616.m3u8
@@ -30,7 +30,7 @@ CCTV2,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226739/1.m3u8
 CCTV2,http://go.bkpcp.top/mg/cctv2
 CCTV2,http://120.198.84.146:9901/tsfile/live/1024_1.m3u8
 CCTV2,http://123.115.207.84:5001/631780532
-CCTV2,http://139.196.27.61:8090/relay/ysp-cctv2.m3u8
+CCTV2,http://39.108.121.82:7004/relay/ysp-cctv2.m3u8
 CCTV2,http://45.192.97.170:8880/play/350208.m3u8
 CCTV2,http://45.192.97.170:8880/play/370554.m3u8
 CCTV2,http://45.192.97.170:8880/play/370617.m3u8
@@ -50,7 +50,7 @@ CCTV3,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226720/1.m3u8
 CCTV3,http://go.bkpcp.top/mg/cctv3
 CCTV3,http://120.198.84.146:9901/tsfile/live/1025_1.m3u8
 CCTV3,http://123.115.207.84:5001/624878271
-CCTV3,http://139.196.27.61:8090/relay/ysp-cctv3.m3u8
+CCTV3,http://39.108.121.82:7004/relay/ysp-cctv3.m3u8
 CCTV3,http://45.192.97.170:8880/play/350209.m3u8
 CCTV3,http://45.192.97.170:8880/play/370555.m3u8
 CCTV3,http://45.192.97.170:8880/play/370618.m3u8
@@ -90,7 +90,7 @@ CCTV5,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226731/1.m3u8
 CCTV5,http://go.bkpcp.top/mg/cctv5
 CCTV5,http://120.198.84.146:9901/tsfile/live/1027_1.m3u8
 CCTV5,http://123.115.207.84:5001/641886683
-CCTV5,http://139.196.27.61:8090/relay/ysp-cctv5.m3u8
+CCTV5,http://39.108.121.82:7004/relay/ysp-cctv5.m3u8
 CCTV5,http://45.192.97.170:8880/play/350213.m3u8
 CCTV5,http://45.192.97.170:8880/play/370557.m3u8
 CCTV5,http://45.192.97.170:8880/play/370620.m3u8
@@ -111,7 +111,6 @@ CCTV5+,http://go.bkpcp.top/mg/cctv5p
 CCTV5+,http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
 CCTV5+,http://39.108.121.82:7004/relay/ysp-cctv5p.m3u8
 CCTV5+,http://123.115.207.84:5001/641886773
-CCTV5+,http://139.196.27.61:8090/relay/ysp-cctv5p.m3u8
 CCTV5+,http://45.192.97.170:8880/play/350214.m3u8
 CCTV5+,http://45.192.97.170:8880/play/370558.m3u8
 CCTV5+,http://45.192.97.170:8880/play/370621.m3u8
@@ -119,6 +118,7 @@ CCTV5+,http://45.192.97.170:8880/play/387674.m3u8
 CCTV5+,http://45.192.97.170:8880/play/98352.m3u8
 CCTV5+,http://45.192.97.170:8880/play/1582.m3u8
 CCTV5+,http://45.192.97.170:8880/play/1615.m3u8
+CCTV5+,http://45.192.97.170:8880/play/1650.m3u8
 CCTV6,http://107.150.60.122/live/cctv6hd.m3u8
 CCTV6,http://192.151.150.154/live/cctv6hd.m3u8
 CCTV6,http://120.196.232.124:8088/PLTV/651/224/3221227606/1.m3u8?HlsProfileId=
@@ -130,7 +130,7 @@ CCTV6,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226699/1.m3u8
 CCTV6,http://go.bkpcp.top/mg/cctv6
 CCTV6,http://120.198.84.146:9901/tsfile/live/1028_1.m3u8
 CCTV6,http://123.115.207.84:5001/624878396
-CCTV6,http://139.196.27.61:8090/relay/ysp-cctv6.m3u8
+CCTV6,http://39.108.121.82:7004/relay/ysp-cctv6.m3u8
 CCTV6,http://45.192.97.170:8880/play/350215.m3u8
 CCTV6,http://45.192.97.170:8880/play/370559.m3u8
 CCTV6,http://45.192.97.170:8880/play/370622.m3u8
@@ -150,7 +150,7 @@ CCTV7,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226721/1.m3u8
 CCTV7,http://go.bkpcp.top/mg/cctv7
 CCTV7,http://120.198.84.146:9901/tsfile/live/1029_1.m3u8
 CCTV7,http://123.115.207.84:5001/673168121
-CCTV7,http://139.196.27.61:8090/relay/ysp-cctv7.m3u8
+CCTV7,http://39.108.121.82:7004/relay/ysp-cctv7.m3u8
 CCTV7,http://45.192.97.170:8880/play/350216.m3u8
 CCTV7,http://45.192.97.170:8880/play/370560.m3u8
 CCTV7,http://45.192.97.170:8880/play/370623.m3u8
@@ -170,7 +170,7 @@ CCTV8,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226715/1.m3u8
 CCTV8,http://go.bkpcp.top/mg/cctv8
 CCTV8,http://120.198.84.146:9901/tsfile/live/1030_1.m3u8
 CCTV8,http://123.115.207.84:5001/624878356
-CCTV8,http://139.196.27.61:8090/relay/ysp-cctv8.m3u8
+CCTV8,http://39.108.121.82:7004/relay/ysp-cctv8.m3u8
 CCTV8,http://45.192.97.170:8880/play/350217.m3u8
 CCTV8,http://45.192.97.170:8880/play/370561.m3u8
 CCTV8,http://45.192.97.170:8880/play/370624.m3u8
@@ -194,7 +194,7 @@ CCTV9,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226657/1.m3u8
 CCTV9,http://go.bkpcp.top/mg/cctv9
 CCTV9,http://120.198.84.146:9901/tsfile/live/1031_1.m3u8
 CCTV9,http://123.115.207.84:5001/673168140
-CCTV9,http://139.196.27.61:8090/relay/ysp-cctv9.m3u8
+CCTV9,http://39.108.121.82:7004/relay/ysp-cctv9.m3u8
 CCTV9,http://45.192.97.170:8880/play/350218.m3u8
 CCTV9,http://45.192.97.170:8880/play/370562.m3u8
 CCTV9,http://45.192.97.170:8880/play/370625.m3u8
@@ -210,7 +210,7 @@ CCTV10,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226708/1.m3u8
 CCTV10,http://go.bkpcp.top/mg/cctv10
 CCTV10,http://120.198.84.146:9901/tsfile/live/1032_1.m3u8
 CCTV10,http://123.115.207.84:5001/624878405
-CCTV10,http://139.196.27.61:8090/relay/ysp-cctv10.m3u8
+CCTV10,http://39.108.121.82:7004/relay/ysp-cctv10.m3u8
 CCTV10,http://45.192.97.170:8880/play/350219.m3u8
 CCTV10,http://45.192.97.170:8880/play/370563.m3u8
 CCTV10,http://45.192.97.170:8880/play/370626.m3u8
@@ -230,7 +230,7 @@ CCTV11,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226714/1.m3u8
 CCTV11,http://go.bkpcp.top/mg/cctv11
 CCTV11,http://120.198.84.146:9901/tsfile/live/1033_1.m3u8
 CCTV11,http://123.115.207.84:5001/667987558
-CCTV11,http://139.196.27.61:8090/relay/ysp-cctv11.m3u8
+CCTV11,http://39.108.121.82:7004/relay/ysp-cctv11.m3u8
 CCTV11,http://45.192.97.170:8880/play/350220.m3u8
 CCTV11,http://45.192.97.170:8880/play/370564.m3u8
 CCTV11,http://45.192.97.170:8880/play/370627.m3u8
@@ -254,7 +254,7 @@ CCTV12,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226748/1.m3u8
 CCTV12,http://go.bkpcp.top/mg/cctv12
 CCTV12,http://120.198.84.146:9901/tsfile/live/1034_1.m3u8
 CCTV12,http://123.115.207.84:5001/673168185
-CCTV12,http://139.196.27.61:8090/relay/ysp-cctv12.m3u8
+CCTV12,http://39.108.121.82:7004/relay/ysp-cctv12.m3u8
 CCTV12,http://45.192.97.170:8880/play/350221.m3u8
 CCTV12,http://45.192.97.170:8880/play/370565.m3u8
 CCTV12,http://45.192.97.170:8880/play/370628.m3u8
@@ -270,7 +270,7 @@ CCTV13,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226717/1.m3u8
 CCTV13,http://go.bkpcp.top/mg/cctv13
 CCTV13,http://120.198.84.146:9901/tsfile/live/1035_1.m3u8
 CCTV13,http://123.115.207.84:5001/608807423
-CCTV13,http://139.196.27.61:8090/relay/ysp-cctv13.m3u8
+CCTV13,http://39.108.121.82:7004/relay/ysp-cctv13.m3u8
 CCTV13,http://45.192.97.170:8880/play/350222.m3u8
 CCTV13,http://45.192.97.170:8880/play/370566.m3u8
 CCTV13,http://45.192.97.170:8880/play/370629.m3u8
@@ -294,7 +294,7 @@ CCTV14,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226663/1.m3u8
 CCTV14,http://go.bkpcp.top/mg/cctv14
 CCTV14,http://120.198.84.146:9901/tsfile/live/1036_1.m3u8
 CCTV14,http://123.115.207.84:5001/624878440
-CCTV14,http://139.196.27.61:8090/relay/ysp-cctv14.m3u8
+CCTV14,http://39.108.121.82:7004/relay/ysp-cctv14.m3u8
 CCTV14,http://45.192.97.170:8880/play/350223.m3u8
 CCTV14,http://45.192.97.170:8880/play/370567.m3u8
 CCTV14,http://45.192.97.170:8880/play/370630.m3u8
@@ -310,7 +310,7 @@ CCTV15,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226648/1.m3u8
 CCTV15,http://go.bkpcp.top/mg/cctv15
 CCTV15,http://120.198.84.146:9901/tsfile/live/1037_1.m3u8
 CCTV15,http://123.115.207.84:5001/673168223
-CCTV15,http://139.196.27.61:8090/relay/ysp-cctv15.m3u8
+CCTV15,http://39.108.121.82:7004/relay/ysp-cctv15.m3u8
 CCTV15,http://45.192.97.170:8880/play/350224.m3u8
 CCTV15,http://45.192.97.170:8880/play/370568.m3u8
 CCTV15,http://45.192.97.170:8880/play/370631.m3u8
@@ -330,7 +330,6 @@ CCTV16,http://go.bkpcp.top/mg/cctv16
 CCTV16,http://120.198.84.146:9901/tsfile/live/1087_1.m3u8
 CCTV16,http://39.108.121.82:7004/relay/ysp-cctv16.m3u8
 CCTV16,http://173.208.234.146/live/cctv16.m3u8
-CCTV16,http://139.196.27.61:8090/relay/ysp-cctv16.m3u8
 CCTV16,http://45.192.97.170:8880/play/370569.m3u8
 CCTV16,http://45.192.97.170:8880/play/387685.m3u8
 CCTV16,http://45.192.97.170:8880/play/387686.m3u8
@@ -339,6 +338,7 @@ CCTV16,http://45.192.97.170:8880/play/1711.m3u8
 CCTV16,http://45.192.97.170:8880/play/1753.m3u8
 CCTV16,http://45.192.97.170:8880/play/1847.m3u8
 CCTV16,http://45.192.97.170:8880/play/3521.m3u8
+CCTV16,http://45.192.97.170:8880/play/3697.m3u8
 CCTV17,http://107.150.60.122/live/cctv17hd.m3u8
 CCTV17,http://192.151.150.154/live/cctv17hd.m3u8
 CCTV17,http://120.196.232.124:8088/PLTV/651/224/3221227566/1.m3u8?HlsProfileId=
@@ -354,14 +354,14 @@ CCTV17,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226727/1.m3u8
 CCTV17,http://go.bkpcp.top/mg/cctv17
 CCTV17,http://120.198.84.146:9901/tsfile/live/1080_1.m3u8
 CCTV17,http://123.115.207.84:5001/673168256
-CCTV17,http://139.196.27.61:8090/relay/ysp-cctv17.m3u8
+CCTV17,http://39.108.121.82:7004/relay/ysp-cctv17.m3u8
 CCTV17,http://45.192.97.170:8880/play/350225.m3u8
 CCTV17,http://45.192.97.170:8880/play/370571.m3u8
 CCTV17,http://45.192.97.170:8880/play/370632.m3u8
 CCTV17,http://45.192.97.170:8880/play/387687.m3u8
 风云剧场,http://107.150.60.122/live/fyjc.m3u8
 风云剧场,http://192.151.150.154/live/fyjc.m3u8
-风云剧场,http://139.196.27.61:8090/relay/ysp-cctvfyjc.m3u8
+风云剧场,http://39.108.121.82:7004/relay/ysp-cctvfyjc.m3u8
 风云剧场,http://45.192.97.170:8880/play/370580.m3u8
 风云剧场,http://45.192.97.170:8880/play/387696.m3u8
 风云剧场,http://45.192.97.170:8880/play/339710.m3u8
@@ -402,7 +402,7 @@ CCTV17,http://45.192.97.170:8880/play/387687.m3u8
 第一剧场,http://107.150.60.122/live/dyjc.m3u8
 第一剧场,http://192.151.150.154/live/dyjc.m3u8
 第一剧场,http://120.198.84.146:9901/tsfile/live/1001_1.m3u8
-第一剧场,http://139.196.27.61:8090/relay/ysp-cctvdyjc.m3u8
+第一剧场,http://39.108.121.82:7004/relay/ysp-cctvdyjc.m3u8
 第一剧场,http://45.192.97.170:8880/play/370581.m3u8
 第一剧场,http://45.192.97.170:8880/play/387697.m3u8
 第一剧场,http://45.192.97.170:8880/play/339708.m3u8
@@ -539,7 +539,7 @@ CCTV17,http://45.192.97.170:8880/play/387687.m3u8
 女性时尚,http://14.145.143.166:14022/rtp/239.253.43.8:5146
 怀旧剧场,http://107.150.60.122/live/hjjc.m3u8
 怀旧剧场,http://192.151.150.154/live/hjjc.m3u8
-怀旧剧场,http://139.196.27.61:8090/relay/ysp-cctvhjjc.m3u8
+怀旧剧场,http://39.108.121.82:7004/relay/ysp-cctvhjjc.m3u8
 怀旧剧场,http://45.192.97.170:8880/play/370582.m3u8
 怀旧剧场,http://45.192.97.170:8880/play/387698.m3u8
 怀旧剧场,http://45.192.97.170:8880/play/339709.m3u8
@@ -597,10 +597,10 @@ CCTV17,http://45.192.97.170:8880/play/387687.m3u8
 电视指南,http://45.192.97.170:8880/play/3877.m3u8
 电视指南,http://45.192.97.170:8880/play/5985.m3u8
 电视指南,http://45.192.97.170:8880/play/5986.m3u8
-电视指南,http://121.10.7.16:4000/udp/239.253.43.10:5146
 电视指南,http://61.145.188.90:60033/udp/239.253.43.10:5146
+电视指南,http://121.10.7.16:4000/udp/239.253.43.10:5146
+电视指南,http://124.165.232.26:8083/rtp/226.0.2.218:9656
 电视指南,http://124.165.232.26:8085/rtp/226.0.2.218:9656
-电视指南,http://124.165.232.26:8084/rtp/226.0.2.218:9656
 电视指南,http://60.30.67.44:8834/rtp/225.1.2.167:5002
 电视指南,http://60.30.67.45:8834/rtp/225.1.2.167:5002
 电视指南,rtsp://183.59.56.116:554/PLTV/88888905/224/3221230003/10000100000000060000000011037421_0.smil?0&accountinfo=%7E%7EV2.0%7EBHePkGqjYN4rI8ecgMjDIg%7EzJeEdQQK6GK7r2Q5jZjxjKYhZiHklGs8wg1XyXUSKdk5d8f2s2AYjzO2-qcyDeaExan3Pra4cuU_Whoju6BKGf666OGX7-GKwJrfpZjwyfM~ExtInfoWNHSPSTb+3AG0FnUkYLPMw=-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2CEND&GuardEncType=2
@@ -683,7 +683,7 @@ CETV1,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226673/1.m3u8
 CETV1,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226673/1.m3u8
 CETV1,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226712/1.m3u8
 CETV1,http://120.198.84.146:9901/tsfile/live/1038_1.m3u8
-CETV1,http://139.196.27.61:8090/relay/ysp-cetv1.m3u8
+CETV1,http://39.108.121.82:7004/relay/ysp-cetv1.m3u8
 CETV1,http://45.192.97.170:8880/play/370613.m3u8
 CETV1,http://45.192.97.170:8880/play/387729.m3u8
 CETV1,http://45.192.97.170:8880/play/3737.m3u8
@@ -757,7 +757,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 湖南卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226698/1.m3u8
 湖南卫视,http://go.bkpcp.top/mg/hunws
 湖南卫视,http://120.198.84.146:9901/tsfile/live/1039_1.m3u8
-湖南卫视,http://139.196.27.61:8090/relay/ysp-hnws.m3u8
+湖南卫视,http://39.108.121.82:7004/relay/ysp-hnws.m3u8
 湖南卫视,http://45.192.97.170:8880/play/370587.m3u8
 湖南卫视,http://45.192.97.170:8880/play/387703.m3u8
 湖南卫视,http://45.192.97.170:8880/play/265893.m3u8
@@ -777,7 +777,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 浙江卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226690/1.m3u8
 浙江卫视,http://go.bkpcp.top/mg/zjws
 浙江卫视,http://120.198.84.146:9901/tsfile/live/1047_1.m3u8
-浙江卫视,http://139.196.27.61:8090/relay/ysp-zjws.m3u8
+浙江卫视,http://39.108.121.82:7004/relay/ysp-zjws.m3u8
 浙江卫视,http://45.192.97.170:8880/play/370586.m3u8
 浙江卫视,http://45.192.97.170:8880/play/387702.m3u8
 浙江卫视,http://45.192.97.170:8880/play/265902.m3u8
@@ -798,7 +798,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 东方卫视,http://go.bkpcp.top/mg/dfws
 东方卫视,http://120.198.84.146:9901/tsfile/live/1066_1.m3u8
 东方卫视,http://123.115.207.84:5001/651632648
-东方卫视,http://139.196.27.61:8090/relay/ysp-dfws.m3u8
+东方卫视,http://39.108.121.82:7004/relay/ysp-dfws.m3u8
 东方卫视,http://45.192.97.170:8880/play/350226.m3u8
 东方卫视,http://45.192.97.170:8880/play/370585.m3u8
 东方卫视,http://45.192.97.170:8880/play/370643.m3u8
@@ -818,7 +818,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 江苏卫视,http://go.bkpcp.top/mg/jsws
 江苏卫视,http://120.198.84.146:9901/tsfile/live/1051_1.m3u8
 江苏卫视,http://123.115.207.84:5001/623899368
-江苏卫视,http://139.196.27.61:8090/relay/ysp-jsws.m3u8
+江苏卫视,http://39.108.121.82:7004/relay/ysp-jsws.m3u8
 江苏卫视,http://45.192.97.170:8880/play/350227.m3u8
 江苏卫视,http://45.192.97.170:8880/play/370584.m3u8
 江苏卫视,http://45.192.97.170:8880/play/370644.m3u8
@@ -839,7 +839,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 安徽卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226655/1.m3u8
 安徽卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226664/1.m3u8
 安徽卫视,http://120.198.84.146:9901/tsfile/live/1060_1.m3u8
-安徽卫视,http://139.196.27.61:8090/relay/ysp-ahws.m3u8
+安徽卫视,http://39.108.121.82:7004/relay/ysp-ahws.m3u8
 安徽卫视,http://45.192.97.170:8880/play/370601.m3u8
 安徽卫视,http://45.192.97.170:8880/play/387717.m3u8
 安徽卫视,http://45.192.97.170:8880/play/265883.m3u8
@@ -859,7 +859,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 东南卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226675/1.m3u8
 东南卫视,http://120.198.84.146:9901/tsfile/live/1042_1.m3u8
 东南卫视,http://123.115.207.84:5001/849116810
-东南卫视,http://139.196.27.61:8090/relay/ysp-fjdnhz.m3u8
+东南卫视,http://39.108.121.82:7004/relay/ysp-fjdnhz.m3u8
 东南卫视,http://45.192.97.170:8880/play/370597.m3u8
 东南卫视,http://45.192.97.170:8880/play/370656.m3u8
 东南卫视,http://45.192.97.170:8880/play/387713.m3u8
@@ -878,7 +878,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 北京卫视,http://go.bkpcp.top/mg/bjws
 北京卫视,http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
 北京卫视,http://123.115.207.84:5001/630287636
-北京卫视,http://139.196.27.61:8090/relay/ysp-bjws.m3u8
+北京卫视,http://39.108.121.82:7004/relay/ysp-bjws.m3u8
 北京卫视,http://45.192.97.170:8880/play/350229.m3u8
 北京卫视,http://45.192.97.170:8880/play/370583.m3u8
 北京卫视,http://45.192.97.170:8880/play/370646.m3u8
@@ -897,7 +897,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 海南卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226683/1.m3u8
 海南卫视,http://go.bkpcp.top/mg/hinws
 海南卫视,http://123.115.207.84:5001/947472502
-海南卫视,http://139.196.27.61:8090/relay/ysp-hnws2.m3u8
+海南卫视,http://39.108.121.82:7004/relay/ysp-hnws2.m3u8
 海南卫视,http://45.192.97.170:8880/play/370592.m3u8
 海南卫视,http://45.192.97.170:8880/play/370657.m3u8
 海南卫视,http://45.192.97.170:8880/play/387708.m3u8
@@ -916,8 +916,8 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 深圳卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226688/1.m3u8
 深圳卫视,http://120.198.84.146:9901/tsfile/live/1052_1.m3u8
 深圳卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-深圳卫视,http://139.196.27.61:8090/relay/ysp-szws.m3u8
-深圳卫视,http://139.196.27.61:8090/proxy/sztv-7867.m3u8
+深圳卫视,http://39.108.121.82:7004/relay/ysp-szws.m3u8
+深圳卫视,http://39.108.121.82:7004/proxy/sztv-7867.m3u8
 深圳卫视,http://45.192.97.170:8880/play/370594.m3u8
 深圳卫视,http://45.192.97.170:8880/play/387710.m3u8
 深圳卫视,http://45.192.97.170:8880/play/265907.m3u8
@@ -967,7 +967,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 吉林卫视,http://120.198.84.146:9901/tsfile/live/1090_1.m3u8
 吉林卫视,http://120.198.84.146:9901/tsfile/live/1096_1.m3u8
 吉林卫视,http://123.115.207.84:5001/947472500
-吉林卫视,http://139.196.27.61:8090/relay/ysp-jlws.m3u8
+吉林卫视,http://39.108.121.82:7004/relay/ysp-jlws.m3u8
 吉林卫视,http://45.192.97.170:8880/play/370605.m3u8
 吉林卫视,http://45.192.97.170:8880/play/370654.m3u8
 吉林卫视,http://45.192.97.170:8880/play/387721.m3u8
@@ -988,7 +988,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 四川卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226659/1.m3u8
 四川卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226697/1.m3u8
 四川卫视,http://120.198.84.146:9901/tsfile/live/1049_1.m3u8
-四川卫视,http://139.196.27.61:8090/relay/ysp-scws.m3u8
+四川卫视,http://39.108.121.82:7004/relay/ysp-scws.m3u8
 四川卫视,http://45.192.97.170:8880/play/370595.m3u8
 四川卫视,http://45.192.97.170:8880/play/387711.m3u8
 四川卫视,http://45.192.97.170:8880/play/265899.m3u8
@@ -1005,7 +1005,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 天津卫视,http://go.kdsvip.top/ysp/tjws
 天津卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226686/1.m3u8
 天津卫视,http://120.198.84.146:9901/tsfile/live/1022_1.m3u8
-天津卫视,http://139.196.27.61:8090/relay/ysp-tjws.m3u8
+天津卫视,http://39.108.121.82:7004/relay/ysp-tjws.m3u8
 天津卫视,http://45.192.97.170:8880/play/370604.m3u8
 天津卫视,http://45.192.97.170:8880/play/387720.m3u8
 天津卫视,http://45.192.97.170:8880/play/265900.m3u8
@@ -1023,7 +1023,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 宁夏卫视,http://120.198.84.146:9901/tsfile/live/1056_1.m3u8
 宁夏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
 宁夏卫视,http://123.115.207.84:5001/738910535
-宁夏卫视,http://139.196.27.61:8090/relay/ysp-nxws.m3u8
+宁夏卫视,http://39.108.121.82:7004/relay/ysp-nxws.m3u8
 宁夏卫视,http://45.192.97.170:8880/play/370607.m3u8
 宁夏卫视,http://45.192.97.170:8880/play/370661.m3u8
 宁夏卫视,http://45.192.97.170:8880/play/387723.m3u8
@@ -1043,7 +1043,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 山东卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226693/1.m3u8
 山东卫视,http://go.bkpcp.top/mg/sdws
 山东卫视,http://120.198.84.146:9901/tsfile/live/1061_1.m3u8
-山东卫视,http://139.196.27.61:8090/relay/ysp-sdws.m3u8
+山东卫视,http://39.108.121.82:7004/relay/ysp-sdws.m3u8
 山东卫视,http://45.192.97.170:8880/play/370603.m3u8
 山东卫视,http://45.192.97.170:8880/play/387719.m3u8
 山东卫视,http://45.192.97.170:8880/play/265897.m3u8
@@ -1061,7 +1061,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 山西卫视,http://go.kdsvip.top/ysp/sxiws
 山西卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226704/1.m3u8
 山西卫视,http://120.198.84.146:9901/tsfile/live/1088_1.m3u8
-山西卫视,http://139.196.27.61:8090/relay/ysp-shanxiws2.m3u8
+山西卫视,http://39.108.121.82:7004/relay/ysp-shanxiws2.m3u8
 山西卫视,http://45.192.97.170:8880/play/370610.m3u8
 山西卫视,http://45.192.97.170:8880/play/387726.m3u8
 山西卫视,http://45.192.97.170:8880/play/1689.m3u8
@@ -1084,7 +1084,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广东卫视,http://go.bkpcp.top/mg/gdws
 广东卫视,http://120.198.84.146:9901/tsfile/live/1000_1.m3u8
 广东卫视,http://123.115.207.84:5001/608831231
-广东卫视,http://139.196.27.61:8090/relay/ysp-gdws.m3u8
+广东卫视,http://39.108.121.82:7004/relay/ysp-gdws.m3u8
 广东卫视,http://45.192.97.170:8880/play/350228.m3u8
 广东卫视,http://45.192.97.170:8880/play/370589.m3u8
 广东卫视,http://45.192.97.170:8880/play/370645.m3u8
@@ -1099,7 +1099,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广西卫视,http://go.kdsvip.top/ysp/gxws
 广西卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226681/1.m3u8
 广西卫视,http://120.198.84.146:9901/tsfile/live/1044_1.m3u8
-广西卫视,http://139.196.27.61:8090/relay/ysp-gxws.m3u8
+广西卫视,http://39.108.121.82:7004/relay/ysp-gxws.m3u8
 广西卫视,http://45.192.97.170:8880/play/370590.m3u8
 广西卫视,http://45.192.97.170:8880/play/387706.m3u8
 广西卫视,http://45.192.97.170:8880/play/265887.m3u8
@@ -1158,7 +1158,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 云南卫视,http://go.kdsvip.top/ysp/wnws
 云南卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226709/1.m3u8
 云南卫视,http://120.198.84.146:9901/tsfile/live/1045_1.m3u8
-云南卫视,http://139.196.27.61:8090/relay/ysp-ynws.m3u8
+云南卫视,http://39.108.121.82:7004/relay/ysp-ynws.m3u8
 云南卫视,http://45.192.97.170:8880/play/370609.m3u8
 云南卫视,http://45.192.97.170:8880/play/387725.m3u8
 云南卫视,http://45.192.97.170:8880/play/265901.m3u8
@@ -1183,7 +1183,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 江西卫视,http://go.bkpcp.top/mg/jxws
 江西卫视,http://120.198.84.146:9901/tsfile/live/1048_1.m3u8
 江西卫视,http://123.115.207.84:5001/783847495
-江西卫视,http://139.196.27.61:8090/relay/ysp-jxws.m3u8
+江西卫视,http://39.108.121.82:7004/relay/ysp-jxws.m3u8
 江西卫视,http://45.192.97.170:8880/play/350232.m3u8
 江西卫视,http://45.192.97.170:8880/play/370599.m3u8
 江西卫视,http://45.192.97.170:8880/play/370649.m3u8
@@ -1202,7 +1202,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 河北卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226684/1.m3u8
 河北卫视,http://120.198.84.146:9901/tsfile/live/1083_1.m3u8
 河北卫视,http://123.115.207.84:5001/962042070
-河北卫视,http://139.196.27.61:8090/relay/ysp-hbws2.m3u8
+河北卫视,http://39.108.121.82:7004/relay/ysp-hbws2.m3u8
 河北卫视,http://45.192.97.170:8880/play/350231.m3u8
 河北卫视,http://45.192.97.170:8880/play/370602.m3u8
 河北卫视,http://45.192.97.170:8880/play/370648.m3u8
@@ -1223,7 +1223,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 河南卫视,http://go.bkpcp.top/mg/hnws
 河南卫视,http://120.198.84.146:9901/tsfile/live/1046_1.m3u8
 河南卫视,http://123.115.207.84:5001/790187291
-河南卫视,http://139.196.27.61:8090/relay/ysp-henanws.m3u8
+河南卫视,http://39.108.121.82:7004/relay/ysp-henanws.m3u8
 河南卫视,http://45.192.97.170:8880/play/370596.m3u8
 河南卫视,http://45.192.97.170:8880/play/370650.m3u8
 河南卫视,http://45.192.97.170:8880/play/387712.m3u8
@@ -1240,7 +1240,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 湖北卫视,http://go.bkpcp.top/mg/hubws
 湖北卫视,http://120.198.84.146:9901/tsfile/live/1043_1.m3u8
 湖北卫视,http://123.115.207.84:5001/947472496
-湖北卫视,http://139.196.27.61:8090/relay/ysp-hbws.m3u8
+湖北卫视,http://39.108.121.82:7004/relay/ysp-hbws.m3u8
 湖北卫视,http://45.192.97.170:8880/play/350234.m3u8
 湖北卫视,http://45.192.97.170:8880/play/370588.m3u8
 湖北卫视,http://45.192.97.170:8880/play/370653.m3u8
@@ -1275,7 +1275,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 西藏卫视,http://go.kdsvip.top/ysp/xzws
 西藏卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226710/1.m3u8
 西藏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
-西藏卫视,http://139.196.27.61:8090/relay/ysp-xzws.m3u8
+西藏卫视,http://39.108.121.82:7004/relay/ysp-xzws.m3u8
 西藏卫视,http://45.192.97.170:8880/play/370612.m3u8
 西藏卫视,http://45.192.97.170:8880/play/387728.m3u8
 西藏卫视,http://45.192.97.170:8880/play/1776.m3u8
@@ -1300,7 +1300,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 贵州卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226672/1.m3u8
 贵州卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226676/1.m3u8
 贵州卫视,http://120.198.84.146:9901/tsfile/live/1041_1.m3u8
-贵州卫视,http://139.196.27.61:8090/relay/ysp-gzhws.m3u8
+贵州卫视,http://39.108.121.82:7004/relay/ysp-gzhws.m3u8
 贵州卫视,http://45.192.97.170:8880/play/370598.m3u8
 贵州卫视,http://45.192.97.170:8880/play/387714.m3u8
 贵州卫视,http://45.192.97.170:8880/play/265888.m3u8
@@ -1319,7 +1319,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 辽宁卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226689/1.m3u8
 辽宁卫视,http://120.198.84.146:9901/tsfile/live/1055_1.m3u8
 辽宁卫视,http://123.115.207.84:5001/630291707
-辽宁卫视,http://139.196.27.61:8090/relay/ysp-lnws.m3u8
+辽宁卫视,http://39.108.121.82:7004/relay/ysp-lnws.m3u8
 辽宁卫视,http://45.192.97.170:8880/play/350230.m3u8
 辽宁卫视,http://45.192.97.170:8880/play/370600.m3u8
 辽宁卫视,http://45.192.97.170:8880/play/370647.m3u8
@@ -1339,7 +1339,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 重庆卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226680/1.m3u8
 重庆卫视,http://120.198.84.146:9901/tsfile/live/1058_1.m3u8
 重庆卫视,http://123.115.207.84:5001/738910914
-重庆卫视,http://139.196.27.61:8090/relay/ysp-cqws.m3u8
+重庆卫视,http://39.108.121.82:7004/relay/ysp-cqws.m3u8
 重庆卫视,http://45.192.97.170:8880/play/370593.m3u8
 重庆卫视,http://45.192.97.170:8880/play/370662.m3u8
 重庆卫视,http://45.192.97.170:8880/play/387709.m3u8
@@ -1360,7 +1360,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 陕西卫视,http://120.198.84.146:9901/tsfile/live/1064_1.m3u8
 陕西卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 陕西卫视,http://123.115.207.84:5001/738910838
-陕西卫视,http://139.196.27.61:8090/relay/ysp-shanxiws.m3u8
+陕西卫视,http://39.108.121.82:7004/relay/ysp-shanxiws.m3u8
 陕西卫视,http://45.192.97.170:8880/play/350233.m3u8
 陕西卫视,http://45.192.97.170:8880/play/370606.m3u8
 陕西卫视,http://45.192.97.170:8880/play/370651.m3u8
@@ -1379,7 +1379,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 青海卫视,http://120.198.84.146:9901/tsfile/live/1057_1.m3u8
 青海卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 青海卫视,http://123.115.207.84:5001/947472506
-青海卫视,http://139.196.27.61:8090/relay/ysp-qhws.m3u8
+青海卫视,http://39.108.121.82:7004/relay/ysp-qhws.m3u8
 青海卫视,http://45.192.97.170:8880/play/370611.m3u8
 青海卫视,http://45.192.97.170:8880/play/370655.m3u8
 青海卫视,http://45.192.97.170:8880/play/387727.m3u8
@@ -1489,7 +1489,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws
 黑龙江卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226716/1.m3u8
 黑龙江卫视,http://120.198.84.146:9901/tsfile/live/1073_1.m3u8
-黑龙江卫视,http://139.196.27.61:8090/relay/ysp-hljws.m3u8
+黑龙江卫视,http://39.108.121.82:7004/relay/ysp-hljws.m3u8
 黑龙江卫视,http://45.192.97.170:8880/play/350238.m3u8
 黑龙江卫视,http://45.192.97.170:8880/play/370591.m3u8
 黑龙江卫视,http://45.192.97.170:8880/play/370664.m3u8
@@ -1508,7 +1508,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws
 内蒙古卫视,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226685/1.m3u8
 内蒙古卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
-内蒙古卫视,http://139.196.27.61:8090/relay/ysp-nmgws.m3u8
+内蒙古卫视,http://39.108.121.82:7004/relay/ysp-nmgws.m3u8
 内蒙古卫视,http://45.192.97.170:8880/play/370608.m3u8
 内蒙古卫视,http://45.192.97.170:8880/play/387724.m3u8
 内蒙古卫视,http://45.192.97.170:8880/play/97417.m3u8
@@ -1527,7 +1527,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 大湾区卫视,http://k.061899.xyz/m.php?id=gddwq
 大湾区卫视,http://120.198.84.146:9901/tsfile/live/1009_1.m3u8
 大湾区卫视,http://123.115.207.84:5001/608917627
-大湾区卫视,http://139.196.27.61:8090/proxy/gdtv-51.m3u8
+大湾区卫视,http://39.108.121.82:7004/proxy/gdtv-51.m3u8
 大湾区卫视,http://45.192.97.170:8880/play/370652.m3u8
 大湾区卫视,http://45.192.97.170:8880/play/3831.m3u8
 大湾区卫视,http://45.192.97.170:8880/play/4112.m3u8
@@ -1582,7 +1582,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 大湾区卫视,http://120.198.84.146:9901/tsfile/live/1009_1.m3u8
 岭南戏曲,http://107.150.60.122/live/gdlnxq.m3u8
 岭南戏曲,http://192.151.150.154/live/gdlnxq.m3u8
-岭南戏曲,http://139.196.27.61:8090/proxy/gdtv-15.m3u8
+岭南戏曲,http://39.108.121.82:7004/proxy/gdtv-15.m3u8
 岭南戏曲,http://120.198.84.146:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 岭南戏曲,http://120.238.94.82:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
 岭南戏曲,http://113.83.242.69:6677/rtp/239.77.0.122:5146
@@ -1605,7 +1605,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广东少儿,http://107.150.60.122/live/gdtvs5.m3u8
 广东少儿,http://192.151.150.154/live/gdtvs5.m3u8
 广东少儿,http://120.198.84.146:9901/tsfile/live/1011_1.m3u8
-广东少儿,http://139.196.27.61:8090/proxy/gdtv-54.m3u8
+广东少儿,http://39.108.121.82:7004/proxy/gdtv-54.m3u8
 广东少儿,http://120.196.235.42:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 广东少儿,http://120.198.95.220:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&down=1
 广东少儿,http://120.238.85.131:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1626,7 +1626,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广东影视,http://k.061899.xyz/m.php?id=gdys
 广东影视,http://120.198.84.146:9901/tsfile/live/1010_1.m3u8
 广东影视,http://123.115.207.84:5001/614961829
-广东影视,http://139.196.27.61:8090/proxy/gdtv-53.m3u8
+广东影视,http://39.108.121.82:7004/proxy/gdtv-53.m3u8
 广东影视,http://45.192.97.170:8880/play/1548.m3u8
 广东影视,http://120.196.235.42:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 广东影视,http://120.238.85.131:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1656,7 +1656,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广东新闻,http://go.bkpcp.top/mg/gdxw
 广东新闻,http://k.061899.xyz/m.php?id=gdxw
 广东新闻,http://120.198.84.146:9901/tsfile/live/1013_1.m3u8
-广东新闻,http://139.196.27.61:8090/proxy/gdtv-45.m3u8
+广东新闻,http://39.108.121.82:7004/proxy/gdtv-45.m3u8
 广东新闻,http://45.192.97.170:8880/play/1549.m3u8
 广东新闻,http://45.192.97.170:8880/play/339696.m3u8
 广东新闻,http://120.198.84.146:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1673,7 +1673,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广东民生,http://k.061899.xyz/m.php?id=gdms
 广东民生,http://120.198.84.146:9901/tsfile/live/1014_1.m3u8
 广东民生,http://173.208.234.146/live/gdtvs1.m3u8?zbj
-广东民生,http://139.196.27.61:8090/proxy/gdtv-48.m3u8
+广东民生,http://39.108.121.82:7004/proxy/gdtv-48.m3u8
 广东民生,http://45.192.97.170:8880/play/1551.m3u8
 广东民生,http://120.198.84.146:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 广东民生,http://113.83.242.69:6677/rtp/239.77.0.225:5146
@@ -1721,7 +1721,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广东经济科教,http://113.65.163.139:4333/rtp/239.77.0.85:5146
 广东经济科教,http://14.145.143.166:14022/rtp/239.77.0.85:5146
 广东经济科教,http://113.95.135.148:8188/rtp/239.77.0.85:5146
-广东经济科教,http://121.10.7.16:4000/udp/239.77.0.85:5146
+广东经济科教,http://61.145.188.90:60033/udp/239.77.0.85:5146
 广州影视,http://113.67.164.93:8888/udp/239.253.43.73:5146
 广州影视,http://php.jdshipin.com:8880/gztv.php?id=yingshi
 广州影视,http://45.192.97.170:8880/play/339697.m3u8
@@ -1745,7 +1745,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广州新闻,http://113.67.164.93:8888/udp/239.253.43.72:5146
 广州新闻,http://php.jdshipin.com:8880/gztv.php?id=xinwen
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=59c3ea18b724415cf80ef20be36478aa&txTime=194f7e9215c
-广州新闻,http://139.196.27.61:8090/gztv-3002
+广州新闻,http://39.108.121.82:7004/gztv-3002
 广州新闻,http://45.192.97.170:8880/play/6381.m3u8
 广州新闻,http://113.83.242.69:6677/rtp/239.253.43.72:5146
 广州新闻,http://183.7.19.121:4022/rtp/239.253.43.72:5146
@@ -1785,7 +1785,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 广州综合,http://113.67.164.93:8888/udp/239.253.43.71:5146
 广州综合,http://php.jdshipin.com:8880/gztv.php?id=zhonghe
 广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=46aee5b07e8bb8fc3f5402d93d4859b0&txTime=18f5ff0491d
-广州综合,http://139.196.27.61:8090/gztv-3001
+广州综合,http://39.108.121.82:7004/gztv-3001
 广州综合,http://45.192.97.170:8880/play/339698.m3u8
 广州综合,http://45.192.97.170:8880/play/6378.m3u8
 广州综合,http://45.192.97.170:8880/play/6379.m3u8
@@ -1844,8 +1844,8 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 汕头经济,http://14.145.143.166:14022/rtp/239.253.43.46:5146
 汕头经济,http://113.95.135.148:8188/rtp/239.253.43.46:5146
 汕头经济,http://2.0754.eu.org/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&down=1
-汕头经济,http://121.10.7.16:4000/udp/239.253.43.46:5146
 汕头经济,http://61.145.188.90:60033/udp/239.253.43.46:5146
+汕头经济,http://121.10.7.16:4000/udp/239.253.43.46:5146
 汕头经济,http://129.211.14.102:25000/gdst.php?id=st2&token=www.9kds.com
 汕头经济,js://sttv.js?id=st2
 汕头综合,http://45.192.97.170:8880/play/339658.m3u8
@@ -1868,7 +1868,7 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 汕头综合,js://sttv.js?id=st1
 汕头综合,http://id.dnmb.cn/gdst.php?id=st1
 汕头综合,http://8.138.7.223/tv/gdst.php?id=st1
-深圳少儿,http://139.196.27.61:8090/proxy/sztv-7881.m3u8
+深圳少儿,http://39.108.121.82:7004/proxy/sztv-7881.m3u8
 深圳少儿,http://116.77.33.98:44330/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 深圳少儿,http://113.83.242.69:6677/rtp/239.77.1.244:5146
 深圳少儿,http://183.7.19.121:4022/rtp/239.77.1.244:5146
@@ -1888,14 +1888,14 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 深圳少儿,http://125.89.163.44:8888/udp/239.77.1.244:5146
 深圳少儿,http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&down=1
 深圳少儿,https://stream1.freetv.fun/shen-zhen-shao-er-2.ctv
-深圳电视剧频道,http://121.10.7.16:4000/udp/239.77.1.177:5146
 深圳电视剧频道,http://61.145.188.90:60033/udp/239.77.1.177:5146
-深圳移动电视,http://139.196.27.61:8090/proxy/sztv-7869.m3u8
+深圳电视剧频道,http://121.10.7.16:4000/udp/239.77.1.177:5146
+深圳移动电视,http://39.108.121.82:7004/proxy/sztv-7869.m3u8
 深圳移动电视,http://nn.7x9d.cn/深圳最新.php?id=szyd
 深圳移动电视,http://125.89.163.44:8888/udp/239.77.1.175:5146
 深圳移动电视,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=2250&tk=a0c4f6cfaba3
-深圳财经生活,http://121.10.7.16:4000/udp/239.77.1.242:5146
 深圳财经生活,http://61.145.188.90:60033/udp/239.77.1.242:5146
+深圳财经生活,http://121.10.7.16:4000/udp/239.77.1.242:5146
 深圳财经生活,http://nn.7x9d.cn/深圳最新.php?id=szcjsh
 深圳财经生活,https://stream1.freetv.fun/shen-zhen-cai-jing-sheng-huo-4.ctv
 深圳财经生活,https://stream1.freetv.fun/shen-zhen-cai-jing-sheng-huo-1.m3u8
@@ -1918,8 +1918,8 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 深圳都市频道,http://113.65.163.139:4333/rtp/239.77.1.176:5146
 深圳都市频道,http://14.145.143.166:14022/rtp/239.77.1.176:5146
 深圳都市频道,http://113.95.135.148:8188/rtp/239.77.1.176:5146
-深圳都市频道,http://121.10.7.16:4000/udp/239.77.1.176:5146
 深圳都市频道,http://61.145.188.90:60033/udp/239.77.1.176:5146
+深圳都市频道,http://121.10.7.16:4000/udp/239.77.1.176:5146
 潮州民生,http://113.83.242.69:6677/rtp/239.253.43.75:5146
 潮州民生,http://183.7.19.121:4022/rtp/239.253.43.75:5146
 潮州民生,http://183.30.201.84:10002/rtp/239.253.43.75:5146
@@ -1946,4 +1946,4 @@ CETV4,http://113.95.135.148:8188/rtp/239.253.43.40:5146
 
 
 更新时间,#genre#
-20261225 19:58,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
+20261226 07:22,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8
